@@ -1,0 +1,527 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================================================
+   Theme Tokens — Default: Cyberpunk Dark
+   ============================================================================ */
+:root,
+[data-theme="cyberpunk-dark"] {
+  color-scheme: dark;
+  --vault-bg: #07090f;
+  --vault-header-bg: rgba(9, 12, 20, 0.9);
+  --vault-sidebar-bg: rgba(10, 13, 22, 0.96);
+  --vault-nav-bg: rgba(10, 14, 24, 0.94);
+
+  --vault-surface-top: rgba(20, 27, 42, 0.8);
+  --vault-surface-bottom: rgba(12, 16, 26, 0.88);
+  --vault-surface-solid: #0e131e;
+  --vault-surface-subtle: rgba(15, 23, 42, 0.65);
+  --vault-surface-hover: rgba(30, 41, 59, 0.55);
+  --vault-code-bg: #07090f;
+  --vault-overlay-bg: rgba(0, 0, 0, 0.72);
+
+  --vault-border: rgba(148, 163, 184, 0.16);
+  --vault-border-subtle: rgba(148, 163, 184, 0.12);
+  --vault-border-strong: rgba(148, 163, 184, 0.28);
+
+  --vault-text: #f1f5f9;
+  --vault-text-secondary: #cbd5e1;
+  --vault-text-muted: #94a3b8;
+  --vault-text-faint: #64748b;
+
+  --vault-input-bg: rgba(15, 23, 42, 0.85);
+  --vault-input-border: rgba(71, 85, 105, 0.75);
+  --vault-placeholder: #64748b;
+
+  --vault-accent: #00d4ff;
+  --vault-accent-rgb: 0, 212, 255;
+  --vault-accent-text: #00d4ff;
+  --vault-accent-fg: #04070d;
+
+  --vault-secondary: #a855f7;
+  --vault-secondary-rgb: 168, 85, 247;
+  --vault-secondary-text: #c084fc;
+
+  --vault-highlight-bg: rgba(0, 212, 255, 0.26);
+  --vault-highlight-text: #ffffff;
+  --vault-highlight-underline: rgba(0, 212, 255, 0.85);
+
+  --vault-card-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+  --vault-scrollbar-thumb: rgba(148, 163, 184, 0.24);
+
+  --font-display: 'Outfit', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* ============================================================================
+   Theme 2: Midnight Blue
+   ============================================================================ */
+[data-theme="midnight-blue"] {
+  color-scheme: dark;
+  --vault-bg: #060e1f;
+  --vault-header-bg: rgba(8, 19, 42, 0.9);
+  --vault-sidebar-bg: rgba(9, 21, 46, 0.96);
+  --vault-nav-bg: rgba(9, 21, 46, 0.94);
+
+  --vault-surface-top: rgba(16, 33, 68, 0.82);
+  --vault-surface-bottom: rgba(10, 22, 48, 0.9);
+  --vault-surface-solid: #0f2042;
+  --vault-surface-subtle: rgba(15, 31, 66, 0.68);
+  --vault-surface-hover: rgba(30, 58, 110, 0.45);
+  --vault-code-bg: #050c1b;
+  --vault-overlay-bg: rgba(2, 6, 20, 0.76);
+
+  --vault-border: rgba(125, 211, 252, 0.16);
+  --vault-border-subtle: rgba(125, 211, 252, 0.12);
+  --vault-border-strong: rgba(125, 211, 252, 0.28);
+
+  --vault-text: #eff6ff;
+  --vault-text-secondary: #cbdcf7;
+  --vault-text-muted: #93b4e0;
+  --vault-text-faint: #6487ba;
+
+  --vault-input-bg: rgba(11, 25, 56, 0.88);
+  --vault-input-border: rgba(74, 117, 186, 0.55);
+  --vault-placeholder: #6487ba;
+
+  --vault-accent: #38bdf8;
+  --vault-accent-rgb: 56, 189, 248;
+  --vault-accent-text: #38bdf8;
+  --vault-accent-fg: #041022;
+
+  --vault-secondary: #818cf8;
+  --vault-secondary-rgb: 129, 140, 248;
+  --vault-secondary-text: #a5b4fc;
+
+  --vault-highlight-bg: rgba(56, 189, 248, 0.28);
+  --vault-highlight-text: #ffffff;
+  --vault-highlight-underline: rgba(56, 189, 248, 0.9);
+
+  --vault-card-shadow: 0 8px 28px rgba(2, 8, 28, 0.38);
+  --vault-scrollbar-thumb: rgba(125, 211, 252, 0.24);
+}
+
+/* ============================================================================
+   Theme 3: Emerald Dark
+   ============================================================================ */
+[data-theme="emerald-dark"] {
+  color-scheme: dark;
+  --vault-bg: #050f0c;
+  --vault-header-bg: rgba(7, 21, 16, 0.9);
+  --vault-sidebar-bg: rgba(8, 24, 19, 0.96);
+  --vault-nav-bg: rgba(8, 24, 19, 0.94);
+
+  --vault-surface-top: rgba(15, 39, 31, 0.82);
+  --vault-surface-bottom: rgba(9, 26, 20, 0.9);
+  --vault-surface-solid: #0f261e;
+  --vault-surface-subtle: rgba(13, 34, 27, 0.7);
+  --vault-surface-hover: rgba(20, 56, 44, 0.52);
+  --vault-code-bg: #040c09;
+  --vault-overlay-bg: rgba(2, 12, 9, 0.76);
+
+  --vault-border: rgba(110, 231, 183, 0.16);
+  --vault-border-subtle: rgba(110, 231, 183, 0.12);
+  --vault-border-strong: rgba(110, 231, 183, 0.28);
+
+  --vault-text: #ecfdf5;
+  --vault-text-secondary: #cbe8dc;
+  --vault-text-muted: #84b8a4;
+  --vault-text-faint: #558775;
+
+  --vault-input-bg: rgba(10, 29, 23, 0.88);
+  --vault-input-border: rgba(52, 118, 95, 0.62);
+  --vault-placeholder: #558775;
+
+  --vault-accent: #10b981;
+  --vault-accent-rgb: 16, 185, 129;
+  --vault-accent-text: #34d399;
+  --vault-accent-fg: #03140e;
+
+  --vault-secondary: #2dd4bf;
+  --vault-secondary-rgb: 45, 212, 191;
+  --vault-secondary-text: #5eead4;
+
+  --vault-highlight-bg: rgba(16, 185, 129, 0.3);
+  --vault-highlight-text: #ffffff;
+  --vault-highlight-underline: rgba(52, 211, 153, 0.9);
+
+  --vault-card-shadow: 0 8px 28px rgba(0, 14, 10, 0.38);
+  --vault-scrollbar-thumb: rgba(110, 231, 183, 0.24);
+}
+
+/* ============================================================================
+   Theme 4: Light Mode
+   ============================================================================ */
+[data-theme="light"] {
+  color-scheme: light;
+  --vault-bg: #f4f7fb;
+  --vault-header-bg: rgba(255, 255, 255, 0.92);
+  --vault-sidebar-bg: rgba(255, 255, 255, 0.98);
+  --vault-nav-bg: rgba(255, 255, 255, 0.96);
+
+  --vault-surface-top: rgba(255, 255, 255, 0.98);
+  --vault-surface-bottom: rgba(248, 250, 252, 0.98);
+  --vault-surface-solid: #ffffff;
+  --vault-surface-subtle: #eef3f9;
+  --vault-surface-hover: #e2e8f0;
+  --vault-code-bg: #f1f5f9;
+  --vault-overlay-bg: rgba(15, 23, 42, 0.45);
+
+  --vault-border: rgba(15, 23, 42, 0.11);
+  --vault-border-subtle: rgba(15, 23, 42, 0.08);
+  --vault-border-strong: rgba(15, 23, 42, 0.2);
+
+  --vault-text: #0f172a;
+  --vault-text-secondary: #334155;
+  --vault-text-muted: #475569;
+  --vault-text-faint: #64748b;
+
+  --vault-input-bg: #ffffff;
+  --vault-input-border: rgba(100, 116, 139, 0.4);
+  --vault-placeholder: #64748b;
+
+  --vault-accent: #0369a1;
+  --vault-accent-rgb: 3, 105, 161;
+  --vault-accent-text: #0369a1;
+  --vault-accent-fg: #ffffff;
+
+  --vault-secondary: #6d28d9;
+  --vault-secondary-rgb: 109, 40, 217;
+  --vault-secondary-text: #6d28d9;
+
+  --vault-highlight-bg: rgba(2, 132, 199, 0.16);
+  --vault-highlight-text: #0f172a;
+  --vault-highlight-underline: rgba(3, 105, 161, 0.78);
+
+  --vault-card-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+  --vault-scrollbar-thumb: rgba(100, 116, 139, 0.35);
+}
+
+/* ============================================================================
+   Theme 5: AMOLED Black
+   ============================================================================ */
+[data-theme="amoled-black"] {
+  color-scheme: dark;
+  --vault-bg: #000000;
+  --vault-header-bg: rgba(0, 0, 0, 0.92);
+  --vault-sidebar-bg: rgba(4, 4, 6, 0.98);
+  --vault-nav-bg: rgba(4, 4, 6, 0.96);
+
+  --vault-surface-top: rgba(12, 12, 17, 0.94);
+  --vault-surface-bottom: rgba(7, 7, 10, 0.96);
+  --vault-surface-solid: #0a0a0e;
+  --vault-surface-subtle: #08080b;
+  --vault-surface-hover: rgba(39, 39, 48, 0.55);
+  --vault-code-bg: #000000;
+  --vault-overlay-bg: rgba(0, 0, 0, 0.84);
+
+  --vault-border: rgba(255, 255, 255, 0.12);
+  --vault-border-subtle: rgba(255, 255, 255, 0.09);
+  --vault-border-strong: rgba(255, 255, 255, 0.22);
+
+  --vault-text: #f8fafc;
+  --vault-text-secondary: #d4d4d8;
+  --vault-text-muted: #9ca3af;
+  --vault-text-faint: #6b7280;
+
+  --vault-input-bg: #08080c;
+  --vault-input-border: rgba(255, 255, 255, 0.2);
+  --vault-placeholder: #6b7280;
+
+  --vault-accent: #22d3ee;
+  --vault-accent-rgb: 34, 211, 238;
+  --vault-accent-text: #22d3ee;
+  --vault-accent-fg: #031014;
+
+  --vault-secondary: #c084fc;
+  --vault-secondary-rgb: 192, 132, 252;
+  --vault-secondary-text: #c084fc;
+
+  --vault-highlight-bg: rgba(34, 211, 238, 0.26);
+  --vault-highlight-text: #ffffff;
+  --vault-highlight-underline: rgba(34, 211, 238, 0.85);
+
+  --vault-card-shadow: 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --vault-scrollbar-thumb: rgba(255, 255, 255, 0.2);
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--vault-bg);
+    color: var(--vault-text);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(var(--vault-accent-rgb), 0.24);
+    color: var(--vault-text);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================================================
+   Semantic Theme Surface & Text Utilities
+   ============================================================================ */
+.vault-app-bg {
+  background-color: var(--vault-bg);
+  color: var(--vault-text);
+}
+
+.vault-header {
+  background-color: var(--vault-header-bg);
+  border-color: var(--vault-border);
+}
+
+.vault-sidebar {
+  background-color: var(--vault-sidebar-bg);
+  border-color: var(--vault-border);
+}
+
+.vault-bottom-nav {
+  background-color: var(--vault-nav-bg);
+  border-color: var(--vault-border);
+}
+
+.vault-glass {
+  background: linear-gradient(
+    180deg,
+    var(--vault-surface-top) 0%,
+    var(--vault-surface-bottom) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--vault-border);
+  box-shadow: var(--vault-card-shadow);
+}
+
+.vault-surface-subtle {
+  background-color: var(--vault-surface-subtle);
+  border-color: var(--vault-border);
+}
+
+.vault-surface-btn {
+  background-color: var(--vault-surface-solid);
+  border-color: var(--vault-border-strong);
+  color: var(--vault-text);
+}
+
+.vault-surface-btn:hover {
+  background-color: var(--vault-surface-hover);
+}
+
+.vault-hover-row:hover {
+  background-color: var(--vault-surface-hover);
+}
+
+.vault-code-surface {
+  background-color: var(--vault-code-bg);
+  border-color: var(--vault-border);
+  color: var(--vault-text);
+}
+
+.vault-input {
+  background-color: var(--vault-input-bg);
+  border-color: var(--vault-input-border);
+  color: var(--vault-text);
+}
+
+.vault-input::placeholder {
+  color: var(--vault-placeholder);
+}
+
+.vault-input:focus {
+  border-color: var(--vault-accent);
+  outline: none;
+}
+
+.vault-select {
+  background-color: var(--vault-surface-solid);
+  border-color: var(--vault-input-border);
+  color: var(--vault-text);
+}
+
+.vault-select:focus {
+  border-color: var(--vault-accent);
+  outline: none;
+}
+
+.vault-text-primary {
+  color: var(--vault-text);
+}
+
+.vault-text-secondary {
+  color: var(--vault-text-secondary);
+}
+
+.vault-text-muted {
+  color: var(--vault-text-muted);
+}
+
+.vault-text-faint {
+  color: var(--vault-text-faint);
+}
+
+.vault-border-default {
+  border-color: var(--vault-border);
+}
+
+.vault-border-strong {
+  border-color: var(--vault-border-strong);
+}
+
+.vault-divide > :not(:last-child) {
+  border-bottom: 1px solid var(--vault-border-subtle);
+}
+
+.vault-modal-overlay {
+  background-color: var(--vault-overlay-bg);
+}
+
+.vault-accent-border {
+  border-color: rgba(var(--vault-accent-rgb), 0.36);
+  box-shadow: 0 0 22px rgba(var(--vault-accent-rgb), 0.12);
+}
+
+.vault-accent-glow {
+  box-shadow: 0 0 18px rgba(var(--vault-accent-rgb), 0.25);
+}
+
+.vault-text-accent {
+  color: var(--vault-accent-text);
+}
+
+.vault-bg-accent {
+  background-color: var(--vault-accent);
+}
+
+.vault-btn-primary {
+  background-color: var(--vault-accent);
+  color: var(--vault-accent-fg);
+}
+
+.vault-bg-accent-soft {
+  background-color: rgba(var(--vault-accent-rgb), 0.12);
+}
+
+.vault-border-accent-soft {
+  border-color: rgba(var(--vault-accent-rgb), 0.32);
+}
+
+.vault-text-secondary-accent {
+  color: var(--vault-secondary-text);
+}
+
+.vault-bg-secondary-soft {
+  background-color: rgba(var(--vault-secondary-rgb), 0.12);
+}
+
+.vault-border-secondary-soft {
+  border-color: rgba(var(--vault-secondary-rgb), 0.34);
+}
+
+.vault-biometric-active {
+  background-color: rgba(34, 197, 94, 0.14);
+  border-color: rgba(34, 197, 94, 0.6);
+  color: #15803d;
+  box-shadow:
+    0 0 14px rgba(34, 197, 94, 0.34),
+    inset 0 0 8px rgba(34, 197, 94, 0.14);
+}
+
+.dark .vault-biometric-active {
+  background-color: rgba(34, 197, 94, 0.16);
+  border-color: rgba(74, 222, 128, 0.58);
+  color: #4ade80;
+  box-shadow:
+    0 0 16px rgba(34, 197, 94, 0.45),
+    inset 0 0 8px rgba(74, 222, 128, 0.16);
+}
+
+.vault-biometric-dot-active {
+  background-color: #22c55e;
+  box-shadow:
+    0 0 6px #22c55e,
+    0 0 12px rgba(34, 197, 94, 0.85);
+}
+
+.dark .vault-biometric-dot-active {
+  background-color: #4ade80;
+  box-shadow:
+    0 0 7px #4ade80,
+    0 0 14px rgba(74, 222, 128, 0.92);
+}
+
+.vault-search-highlight {
+  background-color: var(--vault-highlight-bg);
+  color: var(--vault-highlight-text);
+  border-radius: 3px;
+  padding: 0 2px;
+  font-weight: 600;
+  box-shadow: inset 0 -1.5px 0 var(--vault-highlight-underline);
+}
+
+.vault-grid-backdrop {
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(var(--vault-accent-rgb), 0.09), transparent 40%),
+    radial-gradient(circle at 88% 12%, rgba(var(--vault-secondary-rgb), 0.08), transparent 36%);
+}
+
+[data-theme="amoled-black"] .vault-grid-backdrop {
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(var(--vault-accent-rgb), 0.06), transparent 36%),
+    radial-gradient(circle at 88% 12%, rgba(var(--vault-secondary-rgb), 0.05), transparent 32%);
+}
+
+[data-theme="light"] .vault-grid-backdrop {
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(var(--vault-accent-rgb), 0.07), transparent 42%),
+    radial-gradient(circle at 88% 12%, rgba(var(--vault-secondary-rgb), 0.06), transparent 38%);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--vault-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--vault-scrollbar-thumb);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(var(--vault-accent-rgb), 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
